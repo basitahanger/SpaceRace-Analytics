@@ -1,0 +1,21 @@
+Metric,Value,Note
+Total missions,4324,
+Organisations,56,
+First launch date,1957-10-04,
+Last launch date,2020-08-07,2020 is a partial year
+Missions: Success,3879,89.71% of all missions
+Missions: Failure,339,7.84% of all missions
+Missions: Partial Failure,102,2.36% of all missions
+Missions: Prelaunch Failure,4,0.09% of all missions
+Rocket status: StatusRetired,3534,81.73% of all missions
+Rocket status: StatusActive,790,18.27% of all missions
+Missions with known price,964,22.29% coverage
+Missions with missing price,3360,Excluded from price statistics only
+Mean known price (USD m),153.79,Known prices only
+Median known price (USD m),62.0,Known prices only
+Minimum known price (USD m),5.3,Known prices only
+Maximum known price (USD m),5000.0,Known prices only
+Mean launches per year,67.56,1957-2020
+Median launches per year,61.0,
+Busiest year,1971,119 launches
+Quietest year,1957,3 launches
